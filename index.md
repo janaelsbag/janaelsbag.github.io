@@ -1,15 +1,15 @@
 ---
-title: YOUR NAME
+title: Jana Elsabağ
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Jana Elsabağ 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · jana.elsabag@bahcesehir.edu.tr
 
 ---
 
@@ -50,6 +50,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ---
 
-## 💡 My favorite lab
+## 💡 My favorite lab 05
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+I liked Lab 5 (Linked List) the most. Using pointers was hard, but I learned how to connect nodes.
